@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data HTML</title>
+    <!-- Menghubungkan Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-4">
+        <!-- Judul -->
+        <h2 class="text-primary mb-3">
+            Data Nilai Siswa
+        </h2>
+
+        <!-- table = style tabel bootstrap -->
+        <!-- table-bordered = memberi garis -->
+        <!-- table-hover = ada efek hover -->
+        <table class="table table-bordered table-hover">
+            <tr>
+                <!-- rowspan = menggabungkan baris -->
+                <th rowspan="2">Nama</th>
+                <!-- colspan = menggabungkan kolom -->
+                <th colspan="3" class="text-center">
+                    Nilai
+                </th>
+            </tr>
+            <tr>
+                <th>Kimia</th>
+                <th>Fisika</th>
+                <th>Biologi</th>
+            </tr>
+            <tr>
+                <td>Robby</td>
+                <td>76</td>
+                <td>80</td>
+                <td>81</td>
+            </tr>
+            <tr>
+                <td>Rendi</td>
+                <td>84</td>
+                <td>70</td>
+                <td>75</td>
+            </tr>
+            <tr>
+                <td>Alfian</td>
+                <td>96</td>
+                <td>70</td>
+                <td>71</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Script Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
